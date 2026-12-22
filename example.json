@@ -1,0 +1,10 @@
+{
+  "id": "did:peaq:lab",
+  "controller": "did:peaq:alice",
+  "verificationMethod": [{
+    "id": "did:peaq:lab#solana",
+    "controller": "did:peaq:alice",
+    "type": "Ed25519VerificationKey2020",
+    "publicKeyMultibase": "z6MkiTBz1ymuepAQ4HEHYSF1H8quG5GLVVQR3djdX3mDooWp"
+  }]
+}

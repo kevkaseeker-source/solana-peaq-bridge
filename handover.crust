@@ -1,0 +1,22 @@
+spec handover {
+    chain solana;
+
+    fn eligible(control: bool, found: bool, conflict: bool) -> bool {
+        control && found && conflict == false
+    }
+
+    obligation eligible_truth_table {
+        statement: "forall control found conflict : Bool, eligible control found conflict = (control && found && !conflict)";
+        proof: "by decide";
+    }
+
+    obligation eligible_accepts_clean_handover {
+        statement: "eligible true true false = true";
+        proof: "by decide";
+    }
+
+    obligation eligible_rejects_conflict {
+        statement: "eligible true true true = false";
+        proof: "by decide";
+    }
+}

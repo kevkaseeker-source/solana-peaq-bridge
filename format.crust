@@ -1,0 +1,19 @@
+// Structural gate over already parsed fields. No identity or chain attestation.
+spec format_gate {
+  chain solana;
+  fn accept(single: bool, linked: bool, matching: bool, codec: u64, size: u64) -> bool {
+    single && linked && matching && codec == 237 && size == 32
+  }
+  obligation required_fields {
+    statement: "∀ (s l m : Bool) (c n : Nat), accept s l m c n = true → s = true ∧ l = true ∧ m = true ∧ c = 237 ∧ n = 32";
+    proof: "by intro s l m c n h; simp [accept] at h; exact ⟨h.1.1.1.1, h.1.1.1.2, h.1.1.2, h.1.2, h.2⟩";
+  }
+  obligation complete_input {
+    statement: "accept true true true 237 32 = true";
+    proof: "by decide";
+  }
+  obligation bad_sizes {
+    statement: "accept true true true 237 31 = false ∧ accept true true true 237 33 = false";
+    proof: "by decide";
+  }
+}
