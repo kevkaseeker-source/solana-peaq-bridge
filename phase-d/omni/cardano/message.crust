@@ -1,0 +1,27 @@
+// Boolean abstraction of AttestN3.approve. The predicates are supplied inputs.
+spec approval_gate {
+  chain cardano;
+  fn eligible(present: bool, used: bool, opened: bool, timely: bool, signerOk: bool, signatureOk: bool, dealOk: bool, chainOk: bool, contractOk: bool) -> bool {
+    present && !used && opened && timely && signerOk && signatureOk && dealOk && chainOk && contractOk
+  }
+  obligation exact_gate {
+    statement: "forall p u o t s v d c k : Bool, eligible p u o t s v d c k = (p && !u && o && t && s && v && d && c && k)";
+    proof: "by intros; rfl";
+  }
+  obligation replay_denied {
+    statement: "forall p o t s v d c k : Bool, eligible p true o t s v d c k = false";
+    proof: "by intros; simp [eligible]";
+  }
+  obligation wrong_destination_denied {
+    statement: "forall p u o t s v d : Bool, eligible p u o t s v d false true = false";
+    proof: "by intros; simp [eligible]";
+  }
+  obligation wrong_contract_denied {
+    statement: "forall p u o t s v d c : Bool, eligible p u o t s v d c false = false";
+    proof: "by intros; simp [eligible]";
+  }
+  obligation valid_accepted {
+    statement: "eligible true false true true true true true true true = true";
+    proof: "by decide";
+  }
+}
