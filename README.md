@@ -1,6 +1,6 @@
-# Solana–peaq Bridge
+# One Crust source, native Solana and peaq testnet code; Lean checks the rule, not bytecode
 
-*An experimental interoperability framework for Solana and peaq using Crust.*
+*Experimental research with Crust. The repository keeps its earlier name, solana-peaq-bridge; it does not move assets between chains.*
 
 **Can two implementations read the same peaq-style identity record and agree on a Solana address?** This Phase A prototype gives developers and coding agents an offline example to reproduce, two Python input profiles, and six model statements they can check with Crust and Lean.
 
