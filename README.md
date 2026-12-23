@@ -1,32 +1,110 @@
 # Solana–peaq Bridge
 
-*An Experimental Interoperability Framework using Crust*
+*An experimental interoperability framework for Solana and peaq using Crust.*
 
-This independent Phase A prototype reads an offline peaq-style document and returns a candidate Solana address. It always reports `verified: false`. A decoded address alone cannot establish key possession or current ownership. No RPC, transaction signing, asset transfer or cross-chain messaging is involved.
+**Can two implementations read the same peaq-style identity record and agree on a Solana address?** This Phase A prototype gives developers and coding agents an offline example to reproduce, two Python input profiles, and six model statements they can check with Crust and Lean.
 
-## Run locally
+The bridge translates data only. It never contacts a blockchain, signs a transaction or moves assets. A successful result always includes `"verified": false`. Decoding a public key cannot establish who controls it or whether the record is current.
 
-Use Python 3.11 or newer. The adapter uses only the standard library. Tested with Python 3.14.3.
+## Try the adapter
+
+Clone this repository and run the commands from its root. The adapter uses only the Python standard library (Python 3.11+, tested with 3.14.3). Use synthetic data only.
 
 ```sh
 python -I -B demo.py
 python -B -m unittest bridge test_snapshot
 ```
 
-The demo runs six checks and times five batches of 1,000 translations of a preloaded example. The module command runs 16 tests, including two shared with the demo. To translate a synthetic input from a POSIX shell, run `python -I -B demo.py --stdin < example.json`. Use only test data.
+The demo runs six checks and times five batches of 1,000 in-memory translations. The second command runs 16 tests, two shared with the demo. Together they cover **20 distinct tests**. The timing measures local parsing and conversion only.
 
-## Two input profiles
+### Reproduce one result
 
-- `bridge.translate(raw)` accepts the deliberately narrow synthetic JSON format in `example.json`. It expects one method with the exact fragment `#solana`.
-- `snapshot.resolve(state)` accepts a Python dictionary shaped like selected historical SDK fields. It compares owner and controller, filters Ed25519 methods by controller, tolerates repeated identical keys and rejects conflicting keys. No fragment is required. See `test_snapshot.py` for examples.
+In a POSIX shell, run `python3 -I -B demo.py --stdin < example.json`. In PowerShell, run `Get-Content -Raw example.json | python -I -B demo.py --stdin`.
 
-## Phase A findings
+Expected JSON, formatted for readability:
 
-In a separate local comparison with the [September 2026 reference](https://gitlab.com/kevkaseeker/robopay-peaq-findings/-/tree/24c87d9bda4fd0c25896204d091aa0bc64ff188e), 18 of 22 snapshot inputs produced identical addresses or matching refusals. Four historical fixtures used placeholder owner labels. Replacing them with consistently mapped hexadecimal test addresses brought agreement to 22 of 22. These are reconstructed SDK test objects. No live chain state was queried. The historical harness and fixtures are outside this repository.
+```json
+{
+  "subject": "did:peaq:lab",
+  "controller": "did:peaq:alice",
+  "solanaAddress": "4zvwRjXUKGfvwnParsHAS3HuSVzV5cA4McphgmoCtajS",
+  "verified": false
+}
+```
 
-## What Crust checks
+For a negative test, change only `lab#solana` to `lab#other` in a copy of the input. The same command should return `{"error": "E_METHOD_ID"}` and exit with status 2.
 
-The Python adapter runs independently. `format.crust` models a structural gate over decoded fields. `handover.crust` models the decision to accept a consistent controller and an unambiguous key. In the local research environment, [Crust](https://github.com/Solizardking/Crust/tree/8d54cbc2f4c997fa12c64f4763bc33dc2ef2a259) generated Lean definitions. A separate local harness joined them with the supplied obligations and proofs. Lean 4.36.0 checked all six statements. These checks cover only the abstract rules. They do not verify the Python implementation, the SDK, or deployed programs.
+[Fixed synthetic input](https://github.com/kevkaseeker-source/solana-peaq-bridge/blob/2f0811cade753151ead571a36bf04481cc22d565/example.json) · Git blob `d3011d5543a720f9dde0c20af30b74fed9db0f9f`
+
+## How the two profiles differ
+
+```mermaid
+flowchart LR
+    A["Synthetic JSON"] --> B["Check one #solana method"]
+    C["Historical SDK-style snapshot"] --> D["Match owner and controllers"]
+    D --> E["Require one distinct matching key"]
+    B --> F["Decode Ed25519 key"]
+    E --> F
+    F --> G["Candidate Solana address"]
+```
+
+| Input | Python entry point | Selection rule |
+| --- | --- | --- |
+| [Synthetic JSON](example.json) | [`bridge.translate(raw)`](bridge.py) | Exactly one method with the subject's `#solana` fragment and matching controller. |
+| [Reconstructed SDK fields](test_snapshot.py) | [`snapshot.resolve(state)`](snapshot.py) | Owner and document controller must agree. Select Ed25519 methods controlled by that owner. Identical duplicates are allowed. Conflicting keys are rejected. No fragment is required. |
+
+The distinction matters during a handover. If the owner changes but the document controller still names the previous owner, the snapshot resolver refuses to return an address. It cannot detect a change that occurs after the snapshot was read.
+
+## What Crust and Lean check
+
+The Python adapter runs independently. The [handover model](handover.crust) expresses the selection rule using three Boolean inputs:
+
+```text
+fn eligible(control: bool, found: bool, conflict: bool) -> bool {
+    control && found && conflict == false
+}
+```
+
+| Specification | Scope | Local Lean result |
+| --- | --- | --- |
+| [format.crust](format.crust) | Required flags, Ed25519 codec 237 and a 32-byte payload, including 31- and 33-byte rejection examples | 3/3 |
+| [handover.crust](handover.crust) | All eight Boolean combinations, plus an acceptance example and a conflict rejection example | 3/3 |
+
+These proofs assume the flags and decoded fields are supplied correctly. They do not prove that the Python parser computes them correctly, that the input came from peaq, or that a deployed program will pay a particular address.
+
+### Regenerate and verify the proof receipts
+
+Use Linux or WSL with Git, Python 3 and Lean 4.36.0 on `PATH`. The local run used Python 3.12.3 and [this Crust revision](https://github.com/Solizardking/Crust/tree/8d54cbc2f4c997fa12c64f4763bc33dc2ef2a259). Review the [evaluation terms](https://github.com/Solizardking/Crust/blob/main/EVALUATION-LICENSE.md) before obtaining Crust. The checkout requires network access. The proof steps run locally.
+
+From this repository's root, in Bash:
+
+```bash
+(
+  set -eu
+  work=$(mktemp -d)
+  echo "Local files in $work"
+  git clone --quiet https://github.com/Solizardking/Crust.git "$work/Crust"
+  git -C "$work/Crust" checkout --quiet --detach 8d54cbc2f4c997fa12c64f4763bc33dc2ef2a259
+  lean --version
+  for spec in format handover; do
+    python3 "$work/Crust/crust" prove "$spec.crust" --out "$work/$spec.json"
+    python3 "$work/Crust/crust" verify "$work/$spec.json"
+  done
+)
+```
+
+Each run should report three proved obligations and a successful receipt verification. The JSON receipts stay in the printed temporary directory. The synthetic JSON example exercises the Python adapter separately. It is not an input to the proofs.
+
+## Phase A comparison
+
+We replayed reconstructed SDK test objects from the [September 2026 reference](https://gitlab.com/kevkaseeker/robopay-peaq-findings/-/tree/24c87d9bda4fd0c25896204d091aa0bc64ff188e) through the historical resolver and the snapshot adapter.
+
+| Inputs | Matching outcomes | Explanation |
+| --- | --- | --- |
+| Original fixtures | 18/22 | The new adapter rejected four placeholder owner labels accepted by the historical code. |
+| Same fixtures with consistently mapped hexadecimal test addresses | 22/22 | Five matching address results and 17 matching refusals. |
+
+The comparison counted matching refusals regardless of error wording. The historical comparison harness and data remain outside this repository. The public commands above reproduce the adapter tests and model checks only.
 
 ## Research scope and permission
 
