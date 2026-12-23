@@ -1,0 +1,10 @@
+{
+  "name": "crust-live-proof",
+  "private": true,
+  "type": "module",
+  "description": "Replay Crust reference traces on Solana devnet and peaq agung",
+  "dependencies": {
+    "@solana/web3.js": "^1.99.0",
+    "viem": "^2.58.15"
+  }
+}
