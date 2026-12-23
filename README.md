@@ -6,6 +6,8 @@
 
 The bridge translates data only. It never contacts a blockchain, signs a transaction or moves assets. A successful result always includes `"verified": false`. Decoding a public key cannot establish who controls it or whether the record is current.
 
+**Phase C (live check):** one Crust contract source compiled to Anchor and Solidity gives the reference results on Solana devnet and on peaq agung, including a replay-safe attestation relayed from Solana to peaq. See [phase-c/](phase-c/README.md).
+
 ## Try the adapter
 
 Clone this repository and run the commands from its root. The adapter uses only the Python standard library (Python 3.11+, tested with 3.14.3). Use synthetic data only.
@@ -110,4 +112,4 @@ The comparison counted matching refusals regardless of error wording. The histor
 
 On 23 December 2026 (Berlin time), 8Bit confirmed in writing to Kevin Ehrentraut via X that he could use Crust under the [Crust Evaluation License](https://github.com/Solizardking/Crust/blob/1f26cd82cbea90116e5e2e5085d366efa83c770b/EVALUATION-LICENSE.md). Sections 2 and 4 describe the evaluation and publication terms relied on here. The private correspondence is not reproduced. This project makes no claim to a separate commercial license or permission to redistribute Crust.
 
-This is independent research. No endorsement by Crust, Solana or peaq is implied. Crust is obtained separately under its [evaluation terms](https://github.com/Solizardking/Crust/blob/main/EVALUATION-LICENSE.md). No third-party compiler or generated code is included.
+This is independent research. No endorsement by Crust, Solana or peaq is implied. Crust is obtained separately under its [evaluation terms](https://github.com/Solizardking/Crust/blob/main/EVALUATION-LICENSE.md). No third-party compiler is included. `phase-c/generated/` contains output that a local Crust backend generated from this project's own contracts, published under section 4 of the evaluation terms; parts of Crust that appear in that output remain 8Bit's.

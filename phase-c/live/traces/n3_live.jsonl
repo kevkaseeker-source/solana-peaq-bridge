@@ -1,0 +1,86 @@
+{"D": [["id", 1], ["u64", 1], ["id", 100]], "errors": ["ERR_DEAL_EXISTS", "ERR_DEAL_NOT_FOUND", "ERR_ZERO_ID", "ERR_ZERO_AMOUNT", "ERR_INVALID_DEADLINE", "ERR_INSUFFICIENT_BALANCE", "ERR_INVALID_STATUS", "ERR_DEADLINE_PASSED", "ERR_DEADLINE_NOT_REACHED", "ERR_UNAUTHORIZED_ARBITER", "ERR_INVALID_SIGNATURE", "ERR_WRONG_PAYEE", "ERR_UNAUTHORIZED_CALLER", "ERR_INVALID_TIME", "ERR_ATTESTATION_REPLAYED", "ERR_DEAL_MISMATCH", "ERR_CHAIN_MISMATCH", "ERR_CONTRACT_MISMATCH", "ERR_ARITHMETIC", "ERR_ACCOUNT_KEY", "ERR_INIT_AUTHORITY"]}
+{"C": 1, "a": "fund", "args": [["u64", 1000]], "hints": [["balances", 1]], "e": null}
+{"C": 3, "a": "fund", "args": [["u64", 1000]], "hints": [["balances", 3]], "e": null}
+{"C": 4, "a": "fund", "args": [["u64", 1000]], "hints": [["balances", 4]], "e": null}
+{"C": 5, "a": "fund", "args": [["u64", 1000]], "hints": [["balances", 5]], "e": null}
+{"C": 3, "a": "open_deal", "args": [["id", 13], ["id", 4], ["u64", 50], ["u64", 100]], "hints": [["balances", 3], ["deals", 13]], "e": null}
+{"C": 3, "a": "approve", "args": [["id", 10], ["id", 10], ["u64", 1], ["id", 98], ["id", 4], ["bool", 1]], "hints": [["deals", 10], ["used", 10]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 5, "a": "release", "args": [["id", 0], ["id", 0]], "hints": [["balances", 0], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 1, "a": "open_deal", "args": [["id", 12], ["id", 1], ["u64", 5000], ["u64", 100]], "hints": [["balances", 1], ["deals", 12]], "e": "ERR_INSUFFICIENT_BALANCE"}
+{"C": 3, "a": "release", "args": [["id", 0], ["id", 0]], "hints": [["balances", 0], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 2, "a": "release", "args": [["id", 0], ["id", 4]], "hints": [["balances", 4], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 1, "a": "open_deal", "args": [["id", 10], ["id", 5], ["u64", 0], ["u64", 1]], "hints": [["balances", 1], ["deals", 10]], "e": "ERR_ZERO_AMOUNT"}
+{"C": 2, "a": "advance_time", "args": [["u64", 1]], "hints": [], "e": null}
+{"C": 2, "a": "advance_time", "args": [["u64", 50]], "hints": [], "e": null}
+{"C": 5, "a": "open_deal", "args": [["id", 10], ["id", 4], ["u64", 5000], ["u64", 151]], "hints": [["balances", 5], ["deals", 10]], "e": "ERR_INSUFFICIENT_BALANCE"}
+{"C": 4, "a": "reclaim", "args": [["id", 0]], "hints": [["balances", 4], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 2, "a": "reclaim", "args": [["id", 12]], "hints": [["balances", 2], ["deals", 12]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 1, "a": "release", "args": [["id", 10], ["id", 0]], "hints": [["balances", 0], ["deals", 10]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 1, "a": "advance_time", "args": [["u64", 700]], "hints": [], "e": null}
+{"C": 4, "a": "release", "args": [["id", 11], ["id", 0]], "hints": [["balances", 0], ["deals", 11]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 3, "a": "advance_time", "args": [["u64", 300]], "hints": [], "e": null}
+{"C": 2, "a": "release", "args": [["id", 10], ["id", 0]], "hints": [["balances", 0], ["deals", 10]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 2, "a": "reclaim", "args": [["id", 11]], "hints": [["balances", 2], ["deals", 11]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 2, "a": "release", "args": [["id", 12], ["id", 5]], "hints": [["balances", 5], ["deals", 12]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 4, "a": "approve", "args": [["id", 0], ["id", 11], ["u64", 1], ["id", 98], ["id", 5], ["bool", 1]], "hints": [["deals", 0], ["used", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 4, "a": "open_deal", "args": [["id", 11], ["id", 3], ["u64", 1], ["u64", 1651]], "hints": [["balances", 4], ["deals", 11]], "e": null}
+{"C": 4, "a": "approve", "args": [["id", 12], ["id", 12], ["u64", 8], ["id", 100], ["id", 1], ["bool", 1]], "hints": [["deals", 12], ["used", 12]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 3, "a": "reclaim", "args": [["id", 11]], "hints": [["balances", 3], ["deals", 11]], "e": "ERR_UNAUTHORIZED_CALLER"}
+{"C": 4, "a": "approve", "args": [["id", 11], ["id", 11], ["u64", 1], ["id", 100], ["id", 4], ["bool", 1]], "hints": [["deals", 11], ["used", 11]], "e": "ERR_UNAUTHORIZED_ARBITER"}
+{"C": 3, "a": "approve", "args": [["id", 11], ["id", 0], ["u64", 1], ["id", 100], ["id", 2], ["bool", 1]], "hints": [["deals", 11], ["used", 11]], "e": "ERR_UNAUTHORIZED_ARBITER"}
+{"C": 5, "a": "release", "args": [["id", 11], ["id", 2]], "hints": [["balances", 2], ["deals", 11]], "e": "ERR_INVALID_STATUS"}
+{"C": 3, "a": "release", "args": [["id", 11], ["id", 3]], "hints": [["balances", 3], ["deals", 11]], "e": "ERR_INVALID_STATUS"}
+{"C": 5, "a": "release", "args": [["id", 11], ["id", 3]], "hints": [["balances", 3], ["deals", 11]], "e": "ERR_INVALID_STATUS"}
+{"C": 1, "a": "release", "args": [["id", 10], ["id", 0]], "hints": [["balances", 0], ["deals", 10]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 3, "a": "release", "args": [["id", 0], ["id", 0]], "hints": [["balances", 0], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 1, "a": "advance_time", "args": [["u64", 20]], "hints": [], "e": null}
+{"C": 3, "a": "open_deal", "args": [["id", 11], ["id", 3], ["u64", 999], ["u64", 1171]], "hints": [["balances", 3], ["deals", 11]], "e": "ERR_DEAL_EXISTS"}
+{"C": 3, "a": "release", "args": [["id", 11], ["id", 3]], "hints": [["balances", 3], ["deals", 11]], "e": "ERR_INVALID_STATUS"}
+{"C": 2, "a": "release", "args": [["id", 0], ["id", 0]], "hints": [["balances", 0], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 3, "a": "advance_time", "args": [["u64", 50]], "hints": [], "e": null}
+{"C": 5, "a": "open_deal", "args": [["id", 10], ["id", 1], ["u64", 1], ["u64", 18446744073709551615]], "hints": [["balances", 5], ["deals", 10]], "e": null}
+{"C": 5, "a": "open_deal", "args": [["id", 0], ["id", 5], ["u64", 0], ["u64", 1721]], "hints": [["balances", 5], ["deals", 0]], "e": "ERR_ZERO_ID"}
+{"C": 3, "a": "release", "args": [["id", 0], ["id", 0]], "hints": [["balances", 0], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 5, "a": "advance_time", "args": [["u64", 50]], "hints": [], "e": null}
+{"C": 1, "a": "open_deal", "args": [["id", 12], ["id", 3], ["u64", 999], ["u64", 1771]], "hints": [["balances", 1], ["deals", 12]], "e": null}
+{"C": 5, "a": "reclaim", "args": [["id", 10]], "hints": [["balances", 5], ["deals", 10]], "e": "ERR_DEADLINE_NOT_REACHED"}
+{"C": 2, "a": "release", "args": [["id", 12], ["id", 3]], "hints": [["balances", 3], ["deals", 12]], "e": "ERR_INVALID_STATUS"}
+{"C": 1, "a": "release", "args": [["id", 10], ["id", 3]], "hints": [["balances", 3], ["deals", 10]], "e": "ERR_INVALID_STATUS"}
+{"C": 5, "a": "release", "args": [["id", 10], ["id", 1]], "hints": [["balances", 1], ["deals", 10]], "e": "ERR_INVALID_STATUS"}
+{"C": 4, "a": "advance_time", "args": [["u64", 1]], "hints": [], "e": null}
+{"C": 2, "a": "release", "args": [["id", 10], ["id", 1]], "hints": [["balances", 1], ["deals", 10]], "e": "ERR_INVALID_STATUS"}
+{"C": 5, "a": "open_deal", "args": [["id", 0], ["id", 4], ["u64", 0], ["u64", 1772]], "hints": [["balances", 5], ["deals", 0]], "e": "ERR_ZERO_ID"}
+{"C": 5, "a": "advance_time", "args": [["u64", 1]], "hints": [], "e": null}
+{"C": 2, "a": "release", "args": [["id", 10], ["id", 4]], "hints": [["balances", 4], ["deals", 10]], "e": "ERR_INVALID_STATUS"}
+{"C": 2, "a": "approve", "args": [["id", 11], ["id", 11], ["u64", 1], ["id", 100], ["id", 1], ["bool", 1]], "hints": [["deals", 11], ["used", 11]], "e": null}
+{"C": 4, "a": "release", "args": [["id", 11], ["id", 4]], "hints": [["balances", 4], ["deals", 11]], "e": "ERR_WRONG_PAYEE"}
+{"C": 5, "a": "approve", "args": [["id", 11], ["id", 11], ["u64", 1], ["id", 100], ["id", 1], ["bool", 1]], "hints": [["deals", 11], ["used", 11]], "e": "ERR_ATTESTATION_REPLAYED"}
+{"C": 4, "a": "release", "args": [["id", 0], ["id", 2]], "hints": [["balances", 2], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 1, "a": "release", "args": [["id", 10], ["id", 1]], "hints": [["balances", 1], ["deals", 10]], "e": "ERR_INVALID_STATUS"}
+{"C": 1, "a": "release", "args": [["id", 13], ["id", 4]], "hints": [["balances", 4], ["deals", 13]], "e": "ERR_INVALID_STATUS"}
+{"C": 5, "a": "reclaim", "args": [["id", 10]], "hints": [["balances", 5], ["deals", 10]], "e": "ERR_DEADLINE_NOT_REACHED"}
+{"C": 3, "a": "approve", "args": [["id", 10], ["id", 10], ["u64", 1], ["id", 100], ["id", 3], ["bool", 1]], "hints": [["deals", 10], ["used", 10]], "e": "ERR_UNAUTHORIZED_ARBITER"}
+{"C": 2, "a": "reclaim", "args": [["id", 0]], "hints": [["balances", 2], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 4, "a": "reclaim", "args": [["id", 13]], "hints": [["balances", 4], ["deals", 13]], "e": "ERR_UNAUTHORIZED_CALLER"}
+{"C": 4, "a": "open_deal", "args": [["id", 11], ["id", 2], ["u64", 250], ["u64", 1273]], "hints": [["balances", 4], ["deals", 11]], "e": "ERR_DEAL_EXISTS"}
+{"C": 3, "a": "advance_time", "args": [["u64", 300]], "hints": [], "e": null}
+{"C": 5, "a": "reclaim", "args": [["id", 11]], "hints": [["balances", 5], ["deals", 11]], "e": "ERR_INVALID_STATUS"}
+{"C": 4, "a": "reclaim", "args": [["id", 11]], "hints": [["balances", 4], ["deals", 11]], "e": "ERR_INVALID_STATUS"}
+{"C": 4, "a": "release", "args": [["id", 0], ["id", 4]], "hints": [["balances", 4], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 4, "a": "approve", "args": [["id", 10], ["id", 11], ["u64", 1], ["id", 100], ["id", 1], ["bool", 1]], "hints": [["deals", 10], ["used", 10]], "e": "ERR_DEAL_MISMATCH"}
+{"C": 4, "a": "reclaim", "args": [["id", 11]], "hints": [["balances", 4], ["deals", 11]], "e": "ERR_INVALID_STATUS"}
+{"C": 3, "a": "release", "args": [["id", 11], ["id", 3]], "hints": [["balances", 3], ["deals", 11]], "e": null}
+{"C": 5, "a": "advance_time", "args": [["u64", 50]], "hints": [], "e": null}
+{"C": 5, "a": "open_deal", "args": [["id", 11], ["id", 2], ["u64", 250], ["u64", 1623]], "hints": [["balances", 5], ["deals", 11]], "e": "ERR_DEAL_EXISTS"}
+{"C": 4, "a": "reclaim", "args": [["id", 11]], "hints": [["balances", 4], ["deals", 11]], "e": "ERR_INVALID_STATUS"}
+{"C": 2, "a": "release", "args": [["id", 0], ["id", 0]], "hints": [["balances", 0], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 2, "a": "approve", "args": [["id", 0], ["id", 0], ["u64", 1], ["id", 100], ["id", 3], ["bool", 1]], "hints": [["deals", 0], ["used", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 5, "a": "release", "args": [["id", 0], ["id", 0]], "hints": [["balances", 0], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 4, "a": "open_deal", "args": [["id", 0], ["id", 5], ["u64", 999], ["u64", 1524]], "hints": [["balances", 4], ["deals", 0]], "e": "ERR_ZERO_ID"}
+{"C": 5, "a": "reclaim", "args": [["id", 10]], "hints": [["balances", 5], ["deals", 10]], "e": "ERR_DEADLINE_NOT_REACHED"}
+{"C": 2, "a": "release", "args": [["id", 0], ["id", 0]], "hints": [["balances", 0], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 5, "a": "open_deal", "args": [["id", 10], ["id", 5], ["u64", 250], ["u64", 0]], "hints": [["balances", 5], ["deals", 10]], "e": "ERR_DEAL_EXISTS"}
+{"C": 5, "a": "advance_time", "args": [["u64", 50]], "hints": [], "e": null}
+{"C": 3, "a": "reclaim", "args": [["id", 0]], "hints": [["balances", 3], ["deals", 0]], "e": "ERR_DEAL_NOT_FOUND"}
+{"C": 4, "a": "open_deal", "args": [["id", 11], ["id", 4], ["u64", 999], ["u64", 1673]], "hints": [["balances", 4], ["deals", 11]], "e": "ERR_DEAL_EXISTS"}
+{"Q": [["now", "u64", 1573], ["arbiter", "id", 1], ["total_escrowed", "u64", 1050], ["local_chain_id", "u64", 1], ["local_contract_id", "id", 100]], "maps": [["balances", 1, [["u64", 1]]], ["balances", 2, [["u64", 0]]], ["balances", 3, [["u64", 951]]], ["balances", 4, [["u64", 999]]], ["balances", 5, [["u64", 999]]], ["deals", 0, [["bool", 0], ["u64", 0], ["id", 0], ["id", 0], ["u64", 0], ["u64", 0]]], ["deals", 1, [["bool", 0], ["u64", 0], ["id", 0], ["id", 0], ["u64", 0], ["u64", 0]]], ["deals", 2, [["bool", 0], ["u64", 0], ["id", 0], ["id", 0], ["u64", 0], ["u64", 0]]], ["deals", 3, [["bool", 0], ["u64", 0], ["id", 0], ["id", 0], ["u64", 0], ["u64", 0]]], ["deals", 4, [["bool", 0], ["u64", 0], ["id", 0], ["id", 0], ["u64", 0], ["u64", 0]]], ["deals", 5, [["bool", 0], ["u64", 0], ["id", 0], ["id", 0], ["u64", 0], ["u64", 0]]], ["deals", 10, [["bool", 1], ["u64", 1], ["id", 5], ["id", 1], ["u64", 1], ["u64", 18446744073709551615]]], ["deals", 11, [["bool", 1], ["u64", 3], ["id", 4], ["id", 3], ["u64", 1], ["u64", 1651]]], ["deals", 12, [["bool", 1], ["u64", 1], ["id", 1], ["id", 3], ["u64", 999], ["u64", 1771]]], ["used", 0, [["bool", 0]]], ["used", 1, [["bool", 0]]], ["used", 2, [["bool", 0]]], ["used", 3, [["bool", 0]]], ["used", 4, [["bool", 0]]], ["used", 5, [["bool", 0]]], ["used", 10, [["bool", 0]]], ["used", 11, [["bool", 1]]], ["used", 12, [["bool", 0]]]]}

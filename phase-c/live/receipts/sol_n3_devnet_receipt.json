@@ -1,0 +1,796 @@
+{
+ "chain": "solana-devnet",
+ "program": "FiKsUTdSaQnkEodkdE54VnMcy3i226jQxZYHBCBJhJHH",
+ "state": "A8WH5Zexym9yom1Be7MRD1xqt8b9PoAauo5K1jCiV97j",
+ "steps": [
+  {
+   "i": 0,
+   "caller": 1,
+   "action": "fund",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "4WZXyZ5AkU3A98pkfNQTLXoTMpM2TD54UWZRYnSKQbQtMfiCqycyjNGdYfqQNu2vvZD89gj64gz1hrqW4xe1peK9"
+  },
+  {
+   "i": 1,
+   "caller": 3,
+   "action": "fund",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "p1HojQCTBb22rz7RsPYYtqbXDRqzNStSGUUFvmEnkPvNwDtmzToT2atmE5aXzoFkMhsndtEkQ3AtHXsfZmcbSGU"
+  },
+  {
+   "i": 2,
+   "caller": 4,
+   "action": "fund",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "5kQomJvN1A1Tcp933ZrLLatNnZC3Nh4LVz6KMpU1K2vFRNGK5yY6YNyEYVp7YLhEk3DswszmnGiu4Jf2cvJXV7MD"
+  },
+  {
+   "i": 3,
+   "caller": 5,
+   "action": "fund",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "vi7dYr2A3uhKCxspTBARznDsrWqccn3GjSCr61AYQuQif74VrTjKC2589U1eUaKjZg1psftSxyWs3LRi5KpMe9t"
+  },
+  {
+   "i": 4,
+   "caller": 3,
+   "action": "open_deal",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "3Fry6Ebat7vr4AJiMtpBLh5rP9vKr8dH2oE7bgGNBbwMPz31up47MY5MXfeT4QiH5YQfCYc66DpSdP7kqVcpD86t"
+  },
+  {
+   "i": 5,
+   "caller": 3,
+   "action": "approve",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "58meFaQTm1wfKeYSCkWxymiuDZjVfPdiaSyetMmV2u5PaTyvTaoGSnJ2YxufTJr1UAnkhqCmPdApx7XWDxnzwYtx"
+  },
+  {
+   "i": 6,
+   "caller": 5,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "5i53MEVaebUHA575BN8LApd6DYrCqHkY85Lvc8JBNu5a2ynkCccsuaggH7F7e7cTA2jqHW8xUzAkKrVJuZzn8umq"
+  },
+  {
+   "i": 7,
+   "caller": 1,
+   "action": "open_deal",
+   "want": "ERR_INSUFFICIENT_BALANCE",
+   "got": "ERR_INSUFFICIENT_BALANCE",
+   "pass": true,
+   "tx": "4ggu4BjKEP56bJoBPnHEoNTvqWoEbKPcyJDnZZ7evVpTrsbKv7ZUHUbt57R91cauyE1ejQzMJFFq4fToHL4wCnP3"
+  },
+  {
+   "i": 8,
+   "caller": 3,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "44DMftfdh7Bq49Dy8VPvocjXTpnbmjgFgaWJQ9ED3uWqV6BSbUADnZLEmNM2khAkVEr1gTR1LiyrESenDiETBZcF"
+  },
+  {
+   "i": 9,
+   "caller": 2,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "26Lz3fKErsaaXzgt3EwyvtMpMiMf3RnkzXty7YHwwpz367c3ct66LcP6ijsUxr4pQvj7zaPtAdzhrizgu95CJmux"
+  },
+  {
+   "i": 10,
+   "caller": 1,
+   "action": "open_deal",
+   "want": "ERR_ZERO_AMOUNT",
+   "got": "ERR_ZERO_AMOUNT",
+   "pass": true,
+   "tx": "2Jq3nYCFkiaouNMJBTeF3nTHYEs3ZBmnE2ATE5QaoasfJUAbUSpyckRMKNTPP5cuagJqYywMYnbrfo8KDyLGR4qi"
+  },
+  {
+   "i": 11,
+   "caller": 2,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "QwpLNs2NYXQqqhopJKZjYGhojiCJyPQ6Gvd34bhQEBRQAEDWGzq2Te9R3Un1a1M2SAXL5iJfLcWad1ZqUZ1gsUG"
+  },
+  {
+   "i": 12,
+   "caller": 2,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "r39sGmWC6NPRXUMBqPEmgspY612V7ChQYrXtQ6JC54pQaFdokfKFR7d3emzicuYRUXgeyvujAAiU1FEVLNVrS6R"
+  },
+  {
+   "i": 13,
+   "caller": 5,
+   "action": "open_deal",
+   "want": "ERR_INSUFFICIENT_BALANCE",
+   "got": "ERR_INSUFFICIENT_BALANCE",
+   "pass": true,
+   "tx": "5uE7644yUgYbEDTkBQx8zJtYt9L9SyMxcXfYwo87WjtQgapVHKE6pMJSx4HvXqEV2zNicTFJh5yd8XeKRfByMPc"
+  },
+  {
+   "i": 14,
+   "caller": 4,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "52RL9EAAksKAMy5tufBjQVR5TyFtRKwsuJrvvzqgqcibmH6JdUev34p5HvVprgQ9kZFcXnUq9Ezp8CieFFBvCvyN"
+  },
+  {
+   "i": 15,
+   "caller": 2,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "3MdnopSzyhSGD6S34ZuL1umJVgRJrkoPYK3xiaswhTfKZ7GrvbZTAbmuov6jxh4HWVYjF3x1o9GA5oDgsUX8eMR9"
+  },
+  {
+   "i": 16,
+   "caller": 1,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "65VeKctaPoupNAdmE7sUdupBEtFfzMUZ7ah1Z23jMRuY25rYuJDCkEChGwAfGbHVDeeXPirycsHTnSH51NfjsPxD"
+  },
+  {
+   "i": 17,
+   "caller": 1,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "5hWJuwCuJKeRFGU81hqvSQ2Tcygr3osUp2Gaz1ZiEr1kr1r7Gpwf1RfwAaFrRbZs4siD8mfrf186F9bTgSWG23fd"
+  },
+  {
+   "i": 18,
+   "caller": 4,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "bRKCUKhD2eUwnL9NnJ5A34Km5M2sF6n5VxFPWk9Bx7isyRPuBG4QfrBZd3VcRUrG6vTGpcY3pcCvgxnFxZNhZ6V"
+  },
+  {
+   "i": 19,
+   "caller": 3,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "4Dai4BKuSEptFSmCK3J7fixjKhpiWDkNuQgbd8tE3G8uKtx5zejm7zJfvqnh4ihenEPYyFNkLHQPHgmJL4L2k7FP"
+  },
+  {
+   "i": 20,
+   "caller": 2,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "YDEDCQ2B3iq7H8fCpZ2UNSu9RfUV1Pkt7BHMEx7xAVU31v37J9DQtcVguHmx56V9fQTjSesL5XnB5DJQnnCAj6C"
+  },
+  {
+   "i": 21,
+   "caller": 2,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "59uHcJHqeriq6GTKpXYXRxWufvxKiVqqHQ3av2YMydYtyXJdVyqUEKrAkiUiszL1gi7CSywfmiyWTdpKU3N6WSC7"
+  },
+  {
+   "i": 22,
+   "caller": 2,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "bHUUaV7JmUP8BdJz5XJt7HbxSUhqs6XtGiktgN6DqkVuZPuBMTi6LLvBmSjVSQHMgzhWvnqpCnkrdX6H7Kg4DMk"
+  },
+  {
+   "i": 23,
+   "caller": 4,
+   "action": "approve",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "27DjUyPtbmMKkoksmTDGE5WC1RMXCmygim49e2iq59B2vmM3aXdp85qdNpjMC6pBmXVwKeEHPY3Yohbkhubfk4rk"
+  },
+  {
+   "i": 24,
+   "caller": 4,
+   "action": "open_deal",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "5n9BPhDxx4t7PXv84UUjVJH6yKdmZ9HL4W49uUqoCYt655bc4kdbfGfDXod9T8YpnLJjoMFvFLH58btJsusTPPtM"
+  },
+  {
+   "i": 25,
+   "caller": 4,
+   "action": "approve",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "ympmffQhpgy5a5Lcv48HPTJoTut465ZPAb3fBX72mJso5WGNX1BuNq5S4pcy4jyPcPvn9j1aj6HjYGoppfRe1Wi"
+  },
+  {
+   "i": 26,
+   "caller": 3,
+   "action": "reclaim",
+   "want": "ERR_UNAUTHORIZED_CALLER",
+   "got": "ERR_UNAUTHORIZED_CALLER",
+   "pass": true,
+   "tx": "3XEWRDNN5KQPEEpr3aiT2EvFKNcbLRhQkeP6WFCZBS51vQEvWNA2WWZJR54CuhwYFXLJTxWmyRExDVHbrAKe3u1R"
+  },
+  {
+   "i": 27,
+   "caller": 4,
+   "action": "approve",
+   "want": "ERR_UNAUTHORIZED_ARBITER",
+   "got": "ERR_UNAUTHORIZED_ARBITER",
+   "pass": true,
+   "tx": "48BdgXV2mZHbPTtAcM4jcihAuq5r8q2QhcQecc3cQMrDGQuGPaswdycp5oCDyCZtzXEW5p5PgfAdJMMApzcQrZfu"
+  },
+  {
+   "i": 28,
+   "caller": 3,
+   "action": "approve",
+   "want": "ERR_UNAUTHORIZED_ARBITER",
+   "got": "ERR_UNAUTHORIZED_ARBITER",
+   "pass": true,
+   "tx": "2m9X7U1yTuv6H7j9ALqKwADfTYnmaJokuB7kGzLT5NWXqHYZKGmJUzGscBnGGUkrUwVhcB2eBpPNFRGq1SBnH44X"
+  },
+  {
+   "i": 29,
+   "caller": 5,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "uBZQww7reZghof3TdqCUdHAuhmz5sTuzJmi3gHKvbXCVYNa4iAUezDMqFHPGYK9KkXRjSSFsgZwutvuHQJmx5HS"
+  },
+  {
+   "i": 30,
+   "caller": 3,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "5bY5RM4yfmnXdoH9vX4okFKg38hzquAvZXa4EE7gNVKtsJT2ibWaydzKA6tXLx2QaQSCTZUCGDNiJg3VBnzwmLw3"
+  },
+  {
+   "i": 31,
+   "caller": 5,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "5LKmJAVE8o2qXgUscmmDRPpcppPu8G5gZ7b9AbGP169MQfH65mu8D1uuVVQMKXUb5w2H3477Z9u21MXopxW42x3b"
+  },
+  {
+   "i": 32,
+   "caller": 1,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "4esxqScNRLjSpqhjwrsoojgXeyUhPmeESb5d4FdE72sVvnHrooC74RqNKGgWGnzKwnXd8evLG77eZmXp8Q8z8Nfv"
+  },
+  {
+   "i": 33,
+   "caller": 3,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "2C3VrtHigoBk5macdnaf6FesZDAKyx9teJ3GSV7XpTLQtFfPAkoVARUxNEmMWbHhBTEg3kNuymhjfuhoQPMJC5d"
+  },
+  {
+   "i": 34,
+   "caller": 1,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "4Jt9SVs5x7paKvYdFdtUGaS6VufoqsxrJYHVjssezRrzdyMm7b2Bmb1qTyu8X6pyxp4QRRSrecXsrSocHC2ihdDQ"
+  },
+  {
+   "i": 35,
+   "caller": 3,
+   "action": "open_deal",
+   "want": "ERR_DEAL_EXISTS",
+   "got": "ERR_DEAL_EXISTS",
+   "pass": true,
+   "tx": "3hqd1Nm2M6S7wqjtJ4rcnHsgyRuo6q3951LzQEMWhiDh3G1W4UTDS3Hb8dzQCRUafFueQbSZkePpBV5dfhQL6o6J"
+  },
+  {
+   "i": 36,
+   "caller": 3,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "4YpYDBpQXipFiD4Z7z3DGRSdAXDxJENqJnBKkyH1o5eqT6wz3oj2Gw5C7TXp4ZYCJG8rnFxwSsAz4cnPzDFpTUJT"
+  },
+  {
+   "i": 37,
+   "caller": 2,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "2X1i7s6ydBzC9GMJh2ba5FYgry1Zvqo3VjmtA25QrpjJtRzobwt52sVnjwyku4Aop1wvwQUynfbmXFoMcxRmztgS"
+  },
+  {
+   "i": 38,
+   "caller": 3,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "5eWWkhhbzjtE9wUBAUNsmGBCVFjgRgfrpEXrdQWurQ8gc5VYSMN1jbCpHN2mLdpB2WaUuqZPM42ZhNkp2z8Dm2AN"
+  },
+  {
+   "i": 39,
+   "caller": 5,
+   "action": "open_deal",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "bhJzFYKBYE4dpfnxBnBQxoe5W5u2m3k47wUhWgoGJR2EFC3zNFyjbbv6PnfTvmdDFfNxX5GSfMCWjFpB9oTgoJx"
+  },
+  {
+   "i": 40,
+   "caller": 5,
+   "action": "open_deal",
+   "want": "ERR_ZERO_ID",
+   "got": "ERR_ZERO_ID",
+   "pass": true,
+   "tx": "tuxh1eqvHg2ceq9wbFcAJp7M5vatauBQZaKTNfG8rT4HHgoRRUbWSptZ74qbjFHbUnkQDppgaJs5jaTSy6zi6bA"
+  },
+  {
+   "i": 41,
+   "caller": 3,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "5AZcXGxA6kuqjwLiBWf6bGfxFr4iFpa91vkTnUG9ndbk7CRSTf4JhwvzNtrCNH8jLPYnmd7W1VDSP3oqTCbL218P"
+  },
+  {
+   "i": 42,
+   "caller": 5,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "3qkMdyUbTXDPDGiK4aXnsaHaT9wAD5majFY2TgK2w1JMKUPCLgZ3W9j9KVaQbCGX7T2ijnXCA3vz9id4mRcFfeUB"
+  },
+  {
+   "i": 43,
+   "caller": 1,
+   "action": "open_deal",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "4CMojcwEQNaWTBCdqDJFBMVvAisDQmdqiLtXGmZDqeSBY4T57HQ4M2kK7hhq5ia8KYM2ZQnHW6paHQpk8dBJCArV"
+  },
+  {
+   "i": 44,
+   "caller": 5,
+   "action": "reclaim",
+   "want": "ERR_DEADLINE_NOT_REACHED",
+   "got": "ERR_DEADLINE_NOT_REACHED",
+   "pass": true,
+   "tx": "x9VMQraoNYbL7o1Qq67Rhd6s1ah99kyy6jsheyHYmHGnxfHD6nPSFk2uHuBRNgK7QfGPXKACySJPKhUTXZLGHff"
+  },
+  {
+   "i": 45,
+   "caller": 2,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "3Js86ofLpWy7a4baw9FeamqRtWzqWK5672ndiWZBosV93z3UX3Mv89bKxBRfL9S9Y5YCxW25mmyNVwGTcJBWiejK"
+  },
+  {
+   "i": 46,
+   "caller": 1,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "5o8ZrWjBWshd4tTDaUjmPWy5YtHrTQ5pKmwW5z2P1fFPZ95AqPgwPArM5tG8MUzND5KytVN7j5xnzMqaJbsFH2wC"
+  },
+  {
+   "i": 47,
+   "caller": 5,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "Hy61FyR533TESdsFGsS99QxrmyNTmsFZcu6xpegKgnqQTga3tfWQFeorZ8AeHngWQVryHZ7oyDN92nMmeTQ6Juc"
+  },
+  {
+   "i": 48,
+   "caller": 4,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "2WsHpf225hxtfj5o6JDNBUxtu7asAR3ckhmC9jkGLEfs6A8wjHvMwHSbTVU4t9QZsTEthqsXo4vfiQBrFVbKyUPa"
+  },
+  {
+   "i": 49,
+   "caller": 2,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "2t7ytnDeQM3xDA2SqqanNKZULUnLNqvGgcFkMSc3xehVndNoRw5KuYano6r5QRvwiQXah2D3KSpBdNXsEXF51hZZ"
+  },
+  {
+   "i": 50,
+   "caller": 5,
+   "action": "open_deal",
+   "want": "ERR_ZERO_ID",
+   "got": "ERR_ZERO_ID",
+   "pass": true,
+   "tx": "wiGvyJik79AoEesbj2XBRTWswCZ42tqASRV7JaMZcaez99cyqE6uJhuQZ9NvetQB9DqwHumFRzq2sXFwsBTmSB6"
+  },
+  {
+   "i": 51,
+   "caller": 5,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "2saQZ5pfa6bxBxaEMDHaiHxxEJxeKZPZtFv3rwgCcyuAqLiJQ489Vumndaaog7YZfHGjr6f865VXAPYXwJJdzW9R"
+  },
+  {
+   "i": 52,
+   "caller": 2,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "2ERm4N4bUdf99XekozrrXaVSmBLndycincywic7hNpzVkbR2ghJhbiFqV74szYirpK7G5xEf3kvtp5ukZWFbuesz"
+  },
+  {
+   "i": 53,
+   "caller": 2,
+   "action": "approve",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "3R3yD4x7NWcKWxooJT5eeB6zPKDRse2ZrEHxb1gQfzaXytK21WS6WhFXqpbJvV5zPFSmRFNdVkZ9QW1UdJBmkbUg"
+  },
+  {
+   "i": 54,
+   "caller": 4,
+   "action": "release",
+   "want": "ERR_WRONG_PAYEE",
+   "got": "ERR_WRONG_PAYEE",
+   "pass": true,
+   "tx": "ny4jB7nTuppu8Vew2rqUjwSk5VyarXbioFrCi9Xq7P81WbYqbcGzHvDDLtcpv5DF9bkB6ue91L1VabV1nadXnq3"
+  },
+  {
+   "i": 55,
+   "caller": 5,
+   "action": "approve",
+   "want": "ERR_ATTESTATION_REPLAYED",
+   "got": "ERR_ATTESTATION_REPLAYED",
+   "pass": true,
+   "tx": "5NfzyX4sFQetXWikA3xdoDfSZHXtc4hFuhXpWkUM76UKBLaYfS9m2rr31Rcm5Sws3iAYR4Xo9Shz6ev9ihEgGiSu"
+  },
+  {
+   "i": 56,
+   "caller": 4,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "5nXQxkydSRBJ153m4myhjuWNhukaJ6ceBVcbim93ADDzDRLqNCf7Jp7z8bZQ1QcmJPeQTqprBQuLpqFkYXufqA2m"
+  },
+  {
+   "i": 57,
+   "caller": 1,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "qtGsyQRLgnox3VkZmDMvq1tkpaMN7XWRXCTspC2z8mLTxLssVEGQoNveTZtqkrm36y4n8kYj8nx6f3hVBx6unVH"
+  },
+  {
+   "i": 58,
+   "caller": 1,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "5VBwd9gPV16WCiXV5cKuhwUNAsPC8qrcNgCPTbKCd8ax2dqBncy8qmATnB9vKsGVASfRghwuihD6xV157DPvWpSo"
+  },
+  {
+   "i": 59,
+   "caller": 5,
+   "action": "reclaim",
+   "want": "ERR_DEADLINE_NOT_REACHED",
+   "got": "ERR_DEADLINE_NOT_REACHED",
+   "pass": true,
+   "tx": "yjTqpZQynF276Lpx6don5t7qRsabEJwYbLSQj1gMiVjhBWzcxPGcDkq1WS16SE8b7aAVDPkSsdmFX5pjw4uhfpi"
+  },
+  {
+   "i": 60,
+   "caller": 3,
+   "action": "approve",
+   "want": "ERR_UNAUTHORIZED_ARBITER",
+   "got": "ERR_UNAUTHORIZED_ARBITER",
+   "pass": true,
+   "tx": "5J96eospRKGjvo42yAWxN81VcdHyTit7J4gxmY6kTbTKSYhnG3N2S7ApmVG5t3RnGay1jwg9jDZLuf138FYrXpQT"
+  },
+  {
+   "i": 61,
+   "caller": 2,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "23ngFGHgywTFQ7mUSWXhto48WxppeNhXuah3BR2ar48NejErYBc8r25xzJo19JLNkEE9Df15yKejj3J2ZFrHx6aT"
+  },
+  {
+   "i": 62,
+   "caller": 4,
+   "action": "reclaim",
+   "want": "ERR_UNAUTHORIZED_CALLER",
+   "got": "ERR_UNAUTHORIZED_CALLER",
+   "pass": true,
+   "tx": "3qr7BsRcAsdKkLeBaXCmbeGSy3cSCBNXzwzNRRgUm9yoURuyTTuhNA7TX5G3tCX5gVf4HVFtbSpieTNL4ak7JAEf"
+  },
+  {
+   "i": 63,
+   "caller": 4,
+   "action": "open_deal",
+   "want": "ERR_DEAL_EXISTS",
+   "got": "ERR_DEAL_EXISTS",
+   "pass": true,
+   "tx": "3xhgpGSm27SyZYE9GaEV3CTvxmHR6wuafQKBVyhGg62DyyaWY6Abortjq7VKM7vd4vuwnVS8pxW6zbXuSiRYy51D"
+  },
+  {
+   "i": 64,
+   "caller": 3,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "yYouqFyHRPmaddwBGUiwF5tDnQLbsEhmYodSxVYGU6FksDbfHKKEY9AQK3EDR8jz1uazMbj4mH8z3kd4KnwAR8k"
+  },
+  {
+   "i": 65,
+   "caller": 5,
+   "action": "reclaim",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "2HBrHRjQrRLkDPmh1rLBmwFEKfmR3UgPw9MCZG7xAoH65figpzJu47dLxbDW9yY6D3NjF3mv5efN72UcADVZA4Ap"
+  },
+  {
+   "i": 66,
+   "caller": 4,
+   "action": "reclaim",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "1na4NgBSkLYZr4YWNJZCayFGpA3DE8jbeTEqrEp9TwSq2Qxnp2HLnyrmR73YSa5srjzUk215yi2smCsvEW5ZBVa"
+  },
+  {
+   "i": 67,
+   "caller": 4,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "3oUKQRrgQuZXL6Efd9RvsjMnbx4Wdu4faTm9CSpUo1CJSkc5WPuXZjVPFxkMmzoXd7LKC767kzKJESwa69uQFcij"
+  },
+  {
+   "i": 68,
+   "caller": 4,
+   "action": "approve",
+   "want": "ERR_DEAL_MISMATCH",
+   "got": "ERR_DEAL_MISMATCH",
+   "pass": true,
+   "tx": "rdTZbyE3Etm1caP8LsSayCXtf3oTz5FfEqkN9uvBtUT8YgZSsiHe5XwfD5Gn8Q6tLjBbgurCacKrHHJ23xoZL1Z"
+  },
+  {
+   "i": 69,
+   "caller": 4,
+   "action": "reclaim",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "2whHQ7M1sXVNPmqSMcu24H9KWdFse7SaQFLpeRRzTX2tqWjrKieJGUUyxA2HCkA1n3mvcYBeC4ZmCQRAmGUbSB9d"
+  },
+  {
+   "i": 70,
+   "caller": 3,
+   "action": "release",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "2CJwMqfCZZ6LU1U1r4JEp3sd7JKZgLaqS5WbJ6hCfovNAGvaKG2qK7L72bts6vsXheBedNTmxFPf9VnWbTtQX3dU"
+  },
+  {
+   "i": 71,
+   "caller": 5,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "2H1PrQgiuHMRDBMeeWatRprsKanCc8s4gzdq7MbQkzHqQY2PsRB6BiKTJGwp9rwGjDYVR2Sr1X1a4wjm4BAsPw6a"
+  },
+  {
+   "i": 72,
+   "caller": 5,
+   "action": "open_deal",
+   "want": "ERR_DEAL_EXISTS",
+   "got": "ERR_DEAL_EXISTS",
+   "pass": true,
+   "tx": "5mGTRS83H4doUPW6hABAaPU3FGU5v2KTwG3CfEVgkqh8nRq1GuyzLc52YsZvoz2iX81t1PaomqSLg2gbUFvcyQWn"
+  },
+  {
+   "i": 73,
+   "caller": 4,
+   "action": "reclaim",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true,
+   "tx": "gVERowea2z8VpEtKM3TEr7XU9oUeuwmpMNPJu2XLYb86iCijaiiHVPhbEByCqsEL3yVDoV2kgrb12evfrG5Jssb"
+  },
+  {
+   "i": 74,
+   "caller": 2,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "2oCgndqofGqNEXCHLtgLLFVTGLmUdzCJbhPrPRkXfcB3pRUqVC7Vc5jgiSFD7rxPk8fR1AyTEt1ztatB99XfSbUV"
+  },
+  {
+   "i": 75,
+   "caller": 2,
+   "action": "approve",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "3b7UUstGhnbQS3N4ehtAAxLL4pjxkYoJuEW1R2Fy2Pim6TFfwY1boZDP11fqtvFzDi8dHZkuTUDHcvTbNmCshaxi"
+  },
+  {
+   "i": 76,
+   "caller": 5,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "2767Xwx3UZDUrkbkuuMkF95NUBakUZfyyna934rwECDw5J1RfrfrzB4UrwrNazn8PzdVDHHbtVCfR5AFUotcXnkq"
+  },
+  {
+   "i": 77,
+   "caller": 4,
+   "action": "open_deal",
+   "want": "ERR_ZERO_ID",
+   "got": "ERR_ZERO_ID",
+   "pass": true,
+   "tx": "2eoFM4K3ojU1nZyLnSpSZFYngm5X1HREdRrJ2sPmoDLPKucoE5HJPexofhbXMMGs9YXTdsRpBWJPfQ9pt3FAS7m5"
+  },
+  {
+   "i": 78,
+   "caller": 5,
+   "action": "reclaim",
+   "want": "ERR_DEADLINE_NOT_REACHED",
+   "got": "ERR_DEADLINE_NOT_REACHED",
+   "pass": true,
+   "tx": "5Qs9mgezpyFZC9BJKeDgduGGMmVx4eqUvADAXxiknUjbTKqvhjagDCPxrHKAjJCq89BgWVHv1Xu3X3dEwVK34Hkv"
+  },
+  {
+   "i": 79,
+   "caller": 2,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "3DnznM1txG4bNuBa3W1Br5RjEYRkZECpouoBoM3tJRcS2Bpk5Hn8xU41N7RKnNSRQY5f4p5e5JyEBZ1zq3LZ2NC9"
+  },
+  {
+   "i": 80,
+   "caller": 5,
+   "action": "open_deal",
+   "want": "ERR_DEAL_EXISTS",
+   "got": "ERR_DEAL_EXISTS",
+   "pass": true,
+   "tx": "mA8aH2AskS8jZ1Rym2KEiDSr8KgSuYLr2JpK3M5AgAoEQFgRK3ccEDCK9gruR6AciBtquf8YCfnkTQnt1EpeVD7"
+  },
+  {
+   "i": 81,
+   "caller": 5,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "2TZi7ZSiQij3qAR2N666u1g7Yn2VXHdGwzw3nRF651sFBFvrbNrcCmvPWYg17RnfTMPywZkbTpZ1rCi2hAxx1zNt"
+  },
+  {
+   "i": 82,
+   "caller": 3,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true,
+   "tx": "HESskKxpqh3Zprz1xNh4Nd8mhMrTthSFo8zBh2Bcn1HV1WMHd3p6Bg96p2kHBXkSgrncq7Nrdgs3Sf1vpRdww3J"
+  },
+  {
+   "i": 83,
+   "caller": 4,
+   "action": "open_deal",
+   "want": "ERR_DEAL_EXISTS",
+   "got": "ERR_DEAL_EXISTS",
+   "pass": true,
+   "tx": "29oXVvRv6mv7ieACubkQVFNdxoCiNVtkhXx4D1WJ4qLetJ56C1E3DhAi3q1XMTek7eAvKq2NakTMGdaBwGsSeesm"
+  },
+  {
+   "i": 84,
+   "caller": 2,
+   "action": "fund",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "2xufnR2PccjnT8mAbLEGEDhojbpyve5XaXnrHPDgcqMfvGKAjriBpQrdJxhUL8ss6bGHEDBPTU1CjkQXEphdGjnT"
+  },
+  {
+   "i": 85,
+   "caller": 2,
+   "action": "open_deal",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "5pUq7j5rGaEgeWzKWfsqUjjwSjJrnn3NZnUSxfgxQu9ePDuQakXVcr3cZa5u3rRGgUabb9C6Xskpv6f5npwqg2fq"
+  },
+  {
+   "i": 86,
+   "caller": 1,
+   "action": "approve",
+   "want": "ok",
+   "got": "ok",
+   "pass": true,
+   "tx": "5pcmPax1WHEPcRn9M2rFKz7eswhqqxajG8ToY3yhStNRh5Jr5Qk9BgFJgi5dXZtCyPx6qQSMJwWSvqXj1moFBxvP"
+  }
+ ],
+ "funding": "8XBiLCGtgjDgeGvZZd3sHuZnjRV4Yiysgb9PbkT4Huvv39gj5cAvkvhEh1vPdmNtKgYXQ5YxanpFPca6XwS2oU2",
+ "initialize": "5fbGchiHQf1ijhfvCtyGEgqqQEkoLsTm7phiVrC7jwKVbJdtLq4M5sLki3TddN2TsGvB33yF3KySoarxC2xDY7V",
+ "final_state_matches": true,
+ "failed_steps": 0,
+ "trace": "sol_n3.jsonl",
+ "trace_sha256": "7e8bfa62916ff34523f7d6f85054b0f658278aa9f5351c9ba1ff5bce6b06d54d"
+}

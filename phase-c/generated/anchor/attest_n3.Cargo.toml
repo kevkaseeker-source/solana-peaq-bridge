@@ -1,0 +1,17 @@
+[package]
+name = "attestn3"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.84"
+[lib]
+crate-type = ["cdylib", "lib"]
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+idl-build = ["anchor-lang/idl-build"]
+anchor-debug = []
+custom-heap = []
+custom-panic = []
+[dependencies]
+anchor-lang = { version = "=0.32.2", features = ["init-if-needed"] }

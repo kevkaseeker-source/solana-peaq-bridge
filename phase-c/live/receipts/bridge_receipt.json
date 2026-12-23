@@ -1,0 +1,214 @@
+{
+ "rpc": "https://peaq-agung.api.onfinality.io/public",
+ "chain_id": 9990,
+ "block": 12174894,
+ "method": "deployless eth_call (no transaction, no state written)",
+ "initcode_bytes": 15988,
+ "steps": [
+  {
+   "i": 0,
+   "caller": 2,
+   "action": "fund",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 1,
+   "caller": 2,
+   "action": "open_deal",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 2,
+   "caller": 2,
+   "action": "open_deal",
+   "note": "escrow on peaq",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 3,
+   "caller": 3,
+   "action": "approve",
+   "note": "relay: approval observed on Solana, attestation bound to peaq",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 4,
+   "caller": 3,
+   "action": "approve",
+   "note": "replay of the same attestation",
+   "want": "ERR_ATTESTATION_REPLAYED",
+   "got": "ERR_ATTESTATION_REPLAYED",
+   "pass": true
+  },
+  {
+   "i": 5,
+   "caller": 3,
+   "action": "approve",
+   "note": "attestation still bound to Solana's chain id",
+   "want": "ERR_CHAIN_MISMATCH",
+   "got": "ERR_CHAIN_MISMATCH",
+   "pass": true
+  },
+  {
+   "i": 6,
+   "caller": 4,
+   "action": "release",
+   "note": "payee receives the escrow on peaq",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  }
+ ],
+ "queries": [
+  {
+   "what": "state.now",
+   "pass": true
+  },
+  {
+   "what": "state.arbiter",
+   "pass": true
+  },
+  {
+   "what": "state.total_escrowed",
+   "pass": true
+  },
+  {
+   "what": "state.local_chain_id",
+   "pass": true
+  },
+  {
+   "what": "state.local_contract_id",
+   "pass": true
+  },
+  {
+   "what": "balances[1]",
+   "pass": true
+  },
+  {
+   "what": "balances[2]",
+   "pass": true
+  },
+  {
+   "what": "balances[3]",
+   "pass": true
+  },
+  {
+   "what": "balances[4]",
+   "pass": true
+  },
+  {
+   "what": "balances[5]",
+   "pass": true
+  },
+  {
+   "what": "deals[0]",
+   "pass": true
+  },
+  {
+   "what": "deals[1]",
+   "pass": true
+  },
+  {
+   "what": "deals[2]",
+   "pass": true
+  },
+  {
+   "what": "deals[3]",
+   "pass": true
+  },
+  {
+   "what": "deals[4]",
+   "pass": true
+  },
+  {
+   "what": "deals[5]",
+   "pass": true
+  },
+  {
+   "what": "deals[10]",
+   "pass": true
+  },
+  {
+   "what": "deals[11]",
+   "pass": true
+  },
+  {
+   "what": "deals[12]",
+   "pass": true
+  },
+  {
+   "what": "deals[50]",
+   "pass": true
+  },
+  {
+   "what": "deals[51]",
+   "pass": true
+  },
+  {
+   "what": "used[0]",
+   "pass": true
+  },
+  {
+   "what": "used[1]",
+   "pass": true
+  },
+  {
+   "what": "used[2]",
+   "pass": true
+  },
+  {
+   "what": "used[3]",
+   "pass": true
+  },
+  {
+   "what": "used[4]",
+   "pass": true
+  },
+  {
+   "what": "used[5]",
+   "pass": true
+  },
+  {
+   "what": "used[10]",
+   "pass": true
+  },
+  {
+   "what": "used[11]",
+   "pass": true
+  },
+  {
+   "what": "used[12]",
+   "pass": true
+  },
+  {
+   "what": "used[50]",
+   "pass": true
+  },
+  {
+   "what": "used[51]",
+   "pass": true
+  }
+ ],
+ "failed_steps": 0,
+ "final_state_matches": true,
+ "trace": "peaq_n3.jsonl",
+ "trace_sha256": "ddde04d110b594ba19e5c0c82ecd639adf288cd0318ba005954928aba7bf3619",
+ "source": {
+  "chain": "solana-devnet",
+  "program": "FiKsUTdSaQnkEodkdE54VnMcy3i226jQxZYHBCBJhJHH",
+  "exists": true,
+  "status": 2,
+  "used": true,
+  "deal_account": "BZEkaG5NuAhSe3YPVcfBbR5nzLhLpGdYYBgFZg8XYW6u",
+  "used_account": "9oqsJNJh6U84XZbdEGaQ5fd8jj4dWUsRvtv4YhQW5dvo"
+ },
+ "limit": "att_signature_valid is a boolean input, not a cryptographic signature check; the relay is a demo script"
+}

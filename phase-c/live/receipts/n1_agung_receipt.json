@@ -1,0 +1,747 @@
+{
+ "rpc": "https://peaq-agung.api.onfinality.io/public",
+ "chain_id": 9990,
+ "block": 12174623,
+ "method": "deployless eth_call (no transaction, no state written)",
+ "initcode_bytes": 28756,
+ "steps": [
+  {
+   "i": 0,
+   "caller": 1,
+   "action": "fund",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 1,
+   "caller": 2,
+   "action": "fund",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 2,
+   "caller": 3,
+   "action": "fund",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 3,
+   "caller": 2,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 4,
+   "caller": 1,
+   "action": "advance_time",
+   "want": "ERR_INVALID_TIME",
+   "got": "ERR_INVALID_TIME",
+   "pass": true
+  },
+  {
+   "i": 5,
+   "caller": 1,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 6,
+   "caller": 5,
+   "action": "open_deal",
+   "want": "ERR_INSUFFICIENT_BALANCE",
+   "got": "ERR_INSUFFICIENT_BALANCE",
+   "pass": true
+  },
+  {
+   "i": 7,
+   "caller": 3,
+   "action": "open_deal",
+   "want": "ERR_INVALID_DEADLINE",
+   "got": "ERR_INVALID_DEADLINE",
+   "pass": true
+  },
+  {
+   "i": 8,
+   "caller": 3,
+   "action": "open_deal",
+   "want": "ERR_ZERO_ID",
+   "got": "ERR_ZERO_ID",
+   "pass": true
+  },
+  {
+   "i": 9,
+   "caller": 5,
+   "action": "approve",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 10,
+   "caller": 1,
+   "action": "open_deal",
+   "want": "ERR_INVALID_DEADLINE",
+   "got": "ERR_INVALID_DEADLINE",
+   "pass": true
+  },
+  {
+   "i": 11,
+   "caller": 4,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 12,
+   "caller": 4,
+   "action": "open_deal",
+   "want": "ERR_ZERO_AMOUNT",
+   "got": "ERR_ZERO_AMOUNT",
+   "pass": true
+  },
+  {
+   "i": 13,
+   "caller": 1,
+   "action": "open_deal",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 14,
+   "caller": 5,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 15,
+   "caller": 4,
+   "action": "approve",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 16,
+   "caller": 5,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 17,
+   "caller": 4,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 18,
+   "caller": 4,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 19,
+   "caller": 2,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 20,
+   "caller": 1,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 21,
+   "caller": 2,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 22,
+   "caller": 1,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 23,
+   "caller": 1,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 24,
+   "caller": 4,
+   "action": "open_deal",
+   "want": "ERR_ZERO_ID",
+   "got": "ERR_ZERO_ID",
+   "pass": true
+  },
+  {
+   "i": 25,
+   "caller": 3,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 26,
+   "caller": 3,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true
+  },
+  {
+   "i": 27,
+   "caller": 5,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 28,
+   "caller": 1,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 29,
+   "caller": 2,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 30,
+   "caller": 5,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 31,
+   "caller": 2,
+   "action": "open_deal",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 32,
+   "caller": 3,
+   "action": "approve",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 33,
+   "caller": 5,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 34,
+   "caller": 2,
+   "action": "reclaim",
+   "want": "ERR_DEADLINE_NOT_REACHED",
+   "got": "ERR_DEADLINE_NOT_REACHED",
+   "pass": true
+  },
+  {
+   "i": 35,
+   "caller": 3,
+   "action": "open_deal",
+   "want": "ERR_ZERO_ID",
+   "got": "ERR_ZERO_ID",
+   "pass": true
+  },
+  {
+   "i": 36,
+   "caller": 5,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 37,
+   "caller": 1,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 38,
+   "caller": 3,
+   "action": "reclaim",
+   "want": "ERR_UNAUTHORIZED_CALLER",
+   "got": "ERR_UNAUTHORIZED_CALLER",
+   "pass": true
+  },
+  {
+   "i": 39,
+   "caller": 2,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 40,
+   "caller": 2,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 41,
+   "caller": 1,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 42,
+   "caller": 2,
+   "action": "approve",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 43,
+   "caller": 1,
+   "action": "reclaim",
+   "want": "ERR_DEADLINE_NOT_REACHED",
+   "got": "ERR_DEADLINE_NOT_REACHED",
+   "pass": true
+  },
+  {
+   "i": 44,
+   "caller": 3,
+   "action": "approve",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 45,
+   "caller": 4,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 46,
+   "caller": 3,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 47,
+   "caller": 5,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true
+  },
+  {
+   "i": 48,
+   "caller": 4,
+   "action": "approve",
+   "want": "ERR_UNAUTHORIZED_ARBITER",
+   "got": "ERR_UNAUTHORIZED_ARBITER",
+   "pass": true
+  },
+  {
+   "i": 49,
+   "caller": 3,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 50,
+   "caller": 1,
+   "action": "reclaim",
+   "want": "ERR_DEADLINE_NOT_REACHED",
+   "got": "ERR_DEADLINE_NOT_REACHED",
+   "pass": true
+  },
+  {
+   "i": 51,
+   "caller": 3,
+   "action": "open_deal",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 52,
+   "caller": 3,
+   "action": "approve",
+   "want": "ERR_UNAUTHORIZED_ARBITER",
+   "got": "ERR_UNAUTHORIZED_ARBITER",
+   "pass": true
+  },
+  {
+   "i": 53,
+   "caller": 1,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true
+  },
+  {
+   "i": 54,
+   "caller": 5,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 55,
+   "caller": 3,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 56,
+   "caller": 3,
+   "action": "approve",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 57,
+   "caller": 1,
+   "action": "open_deal",
+   "want": "ERR_DEAL_EXISTS",
+   "got": "ERR_DEAL_EXISTS",
+   "pass": true
+  },
+  {
+   "i": 58,
+   "caller": 4,
+   "action": "open_deal",
+   "want": "ERR_DEAL_EXISTS",
+   "got": "ERR_DEAL_EXISTS",
+   "pass": true
+  },
+  {
+   "i": 59,
+   "caller": 1,
+   "action": "approve",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 60,
+   "caller": 3,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 61,
+   "caller": 4,
+   "action": "release",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 62,
+   "caller": 1,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true
+  },
+  {
+   "i": 63,
+   "caller": 3,
+   "action": "approve",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 64,
+   "caller": 4,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 65,
+   "caller": 3,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true
+  },
+  {
+   "i": 66,
+   "caller": 3,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 67,
+   "caller": 2,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 68,
+   "caller": 3,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 69,
+   "caller": 3,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true
+  },
+  {
+   "i": 70,
+   "caller": 5,
+   "action": "open_deal",
+   "want": "ERR_DEAL_EXISTS",
+   "got": "ERR_DEAL_EXISTS",
+   "pass": true
+  },
+  {
+   "i": 71,
+   "caller": 4,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 72,
+   "caller": 1,
+   "action": "reclaim",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 73,
+   "caller": 1,
+   "action": "approve",
+   "want": "ERR_DEADLINE_PASSED",
+   "got": "ERR_DEADLINE_PASSED",
+   "pass": true
+  },
+  {
+   "i": 74,
+   "caller": 3,
+   "action": "reclaim",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true
+  },
+  {
+   "i": 75,
+   "caller": 3,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 76,
+   "caller": 4,
+   "action": "approve",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  },
+  {
+   "i": 77,
+   "caller": 5,
+   "action": "release",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true
+  },
+  {
+   "i": 78,
+   "caller": 1,
+   "action": "advance_time",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 79,
+   "caller": 3,
+   "action": "reclaim",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true
+  },
+  {
+   "i": 80,
+   "caller": 2,
+   "action": "approve",
+   "want": "ok",
+   "got": "ok",
+   "pass": true
+  },
+  {
+   "i": 81,
+   "caller": 1,
+   "action": "approve",
+   "want": "ERR_INVALID_STATUS",
+   "got": "ERR_INVALID_STATUS",
+   "pass": true
+  },
+  {
+   "i": 82,
+   "caller": 5,
+   "action": "release",
+   "want": "ERR_DEAL_NOT_FOUND",
+   "got": "ERR_DEAL_NOT_FOUND",
+   "pass": true
+  }
+ ],
+ "queries": [
+  {
+   "what": "state.now",
+   "pass": true
+  },
+  {
+   "what": "state.arbiter",
+   "pass": true
+  },
+  {
+   "what": "state.total_escrowed",
+   "pass": true
+  },
+  {
+   "what": "balances[1]",
+   "pass": true
+  },
+  {
+   "what": "balances[2]",
+   "pass": true
+  },
+  {
+   "what": "balances[3]",
+   "pass": true
+  },
+  {
+   "what": "balances[4]",
+   "pass": true
+  },
+  {
+   "what": "balances[5]",
+   "pass": true
+  },
+  {
+   "what": "deals[0]",
+   "pass": true
+  },
+  {
+   "what": "deals[1]",
+   "pass": true
+  },
+  {
+   "what": "deals[2]",
+   "pass": true
+  },
+  {
+   "what": "deals[3]",
+   "pass": true
+  },
+  {
+   "what": "deals[4]",
+   "pass": true
+  },
+  {
+   "what": "deals[5]",
+   "pass": true
+  },
+  {
+   "what": "deals[10]",
+   "pass": true
+  },
+  {
+   "what": "deals[11]",
+   "pass": true
+  },
+  {
+   "what": "deals[12]",
+   "pass": true
+  }
+ ],
+ "failed_steps": 0,
+ "final_state_matches": true,
+ "trace": "n1_live.jsonl",
+ "trace_sha256": "40fd25ad6052ddd6d53942f715a2383407ad2d4b1fdebec3f529359b6ea28ce2"
+}
